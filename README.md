@@ -1,11 +1,21 @@
 # Vértice Advocacia — landing page para escritório de advocacia
 
+![Rolagem da página: do hero com o V em bronze 3D até o formulário de contato](docs/screenshots/scroll.gif)
+
 Landing page para um escritório de advocacia **fictício**, feita como projeto de portfólio e como modelo para
 escritórios reais adaptarem com seu nome, suas áreas e seus contatos.
 O conceito: **estratégia, não fórmulas prontas**. Uma advocacia próxima e sóbria, que escuta primeiro e fala
 com clareza sobre possibilidades e riscos, sem prometer resultado.
 
 **Ver online:** https://patrickbrayam911.github.io/ADVOGACIA/
+
+| O escritório | Áreas de atuação |
+|---|---|
+| ![Seção O escritório, com a porta entreaberta e o texto Antes de decidir, você entende o caminho](docs/screenshots/escritorio.jpg) | ![Três frentes de atuação: Direito Civil, Família e Sucessões e Direito Empresarial](docs/screenshots/atuacao.jpg) |
+| **Como conduzimos** | **Contato** |
+| ![Três princípios de condução de cada caso, ao lado da foto de uma sala de reunião](docs/screenshots/conducao.jpg) | ![Formulário que prepara a mensagem para o WhatsApp, com os dados do escritório](docs/screenshots/contato.jpg) |
+
+![Versão mobile: hero, áreas de atuação e contato](docs/screenshots/mobile.jpg)
 
 ## Destaques
 
