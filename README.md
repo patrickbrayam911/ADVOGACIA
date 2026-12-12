@@ -1,8 +1,31 @@
-# Vértice Advocacia & Consultoria
+# Vértice Advocacia — landing page para escritório de advocacia
 
-Landing page demonstrativa para um escritório de advocacia **fictício**. É uma peça de portfólio e um modelo para escritórios reais adaptarem com seu nome, suas áreas e seus contatos.
+Landing page para um escritório de advocacia **fictício**, feita como projeto de portfólio e como modelo para
+escritórios reais adaptarem com seu nome, suas áreas e seus contatos.
+O conceito: **estratégia, não fórmulas prontas**. Uma advocacia próxima e sóbria, que escuta primeiro e fala
+com clareza sobre possibilidades e riscos, sem prometer resultado.
 
-O site é HTML, CSS e JavaScript puros, servidos pelo [Vite](https://vite.dev). O primeiro contato vai para o **WhatsApp**: o formulário monta a mensagem e abre `wa.me` para o visitante revisar e enviar. Nada é enviado nem armazenado pelo site.
+**Ver online:** https://patrickbrayam911.github.io/ADVOGACIA/
+
+## Destaques
+
+- **Primeiro contato pelo WhatsApp.** O formulário monta a mensagem e abre `wa.me` para o visitante revisar e
+  enviar. O site não envia nem armazena nada.
+- **Cena 3D no hero** com [Three.js](https://threejs.org), carregada à parte do resto da página.
+- **Dentro das regras da OAB.** O conteúdo segue o Código de Ética e o Provimento 205/2021: sem promessa de
+  resultado, sem depoimentos ou números inventados e com aviso de layout demonstrativo no rodapé.
+- **Testado de verdade:** testes Playwright em 360, 390, 768 e 1440 px cobrem layout, menu, FAQ, WhatsApp e
+  acessibilidade (axe).
+- **Pronto para virar site real.** O comando `npm run verificar:publicacao` reprova a publicação enquanto sobrar
+  algum campo de modelo, como textos entre colchetes ou o número de WhatsApp de exemplo.
+
+## Stack
+
+- HTML, CSS e JavaScript puros, servidos pelo [Vite](https://vite.dev)
+- [Three.js](https://threejs.org) para a cena 3D do hero
+- [Playwright](https://playwright.dev) + [axe-core](https://github.com/dequelabs/axe-core) para os testes
+- Prettier · [sharp](https://sharp.pixelplumbing.com/) para otimizar as imagens
+- GitHub Actions: CI e publicação no GitHub Pages
 
 ## Rodando localmente
 
@@ -20,6 +43,11 @@ npm run verificar:publicacao  # antes de publicar: falha se sobrar campo de mode
 
 Na primeira vez, instale o navegador dos testes com `npx playwright install chromium`.
 
+O site usa caminhos absolutos (`/images/…`, `/fonts/…`, inclusive dentro do CSS), e o Vite os reescreve com a
+variável `BASE_PATH`. Sem ela, o site fica na raiz de um domínio (Netlify, Vercel, Cloudflare Pages ou domínio
+próprio). O workflow `.github/workflows/pages.yml` usa o nome do repositório como `BASE_PATH` e publica no
+GitHub Pages a cada push na `main`.
+
 ## Estrutura
 
 | Arquivo | O que tem |
@@ -28,6 +56,7 @@ Na primeira vez, instale o navegador dos testes com `npx playwright install chro
 | `privacidade.html` | Modelo de política de privacidade (mesmo cabeçalho, rodapé, CSS e JS) |
 | `styles.css` | Estilos, com títulos de seção; cores e fontes em variáveis no `:root` |
 | `script.js` | Menu móvel, animação de entrada, cards de área e formulário → WhatsApp |
+| `hero-3d.js` | Cena 3D do hero (Three.js) |
 | `public/` | Fontes self-hosted, favicon e imagens WebP (servidos na raiz do site) |
 | `tests/site.spec.js` | Layout em 360/390/768/1440px, menu, FAQ, WhatsApp, acessibilidade (axe) |
 | `PRODUCT.md`, `DESIGN.md` | Contexto do produto e sistema de design |
@@ -53,6 +82,7 @@ Publicidade de advocacia segue o Código de Ética da OAB e o Provimento 205/202
 - O site não coleta dados: mantenha o contato preparado no navegador e entregue ao WhatsApp.
 - Enquanto for demonstração, mantenha no rodapé o aviso de layout demonstrativo.
 
-## Publicação
+## Créditos
 
-O site usa caminhos absolutos (`/images/…`, `/fonts/…`, inclusive dentro do CSS). Ele funciona direto na raiz de um domínio (Netlify, Vercel, Cloudflare Pages ou domínio próprio). Para publicar num subcaminho, como `usuario.github.io/Projeto-Advogacia/`, esses caminhos precisam ser ajustados antes.
+Projeto de portfólio por **Patrick Borges**. A Vértice Advocacia & Consultoria não existe: nomes, endereço,
+telefone e áreas são fictícios, e o formulário não envia nada. Imagens geradas com IA no Leonardo.ai.
