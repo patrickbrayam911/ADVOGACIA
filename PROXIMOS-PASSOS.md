@@ -5,7 +5,7 @@ Atualizado em 07/12/2026. Este arquivo serve de passagem entre sessões. Arquite
 ## Onde paramos
 
 - **Tudo está na `main`** e é a única branch, local e no GitHub. Os PRs #1 (redesenho), #2 (deploy do Pages) e #3 (actions do CI) foram mesclados.
-- **O repositório é público.** O site está no ar em https://patrickbrayam911.github.io/Projeto-Advogacia/ e é publicado sozinho a cada push na `main`.
+- **O repositório é público.** O site está no ar em https://patrickbrayam911.github.io/ADVOGACIA/ e é publicado sozinho a cada push na `main`.
 - A suíte tem **32 testes Playwright** e todos passam, localmente e no CI. O Prettier está limpo.
 - A pasta `.claude/` (skills Impeccable e img2threejs) fica fora do git de propósito. Pergunte antes de versioná-la.
 
@@ -30,7 +30,7 @@ Atualizado em 07/12/2026. Este arquivo serve de passagem entre sessões. Arquite
 ### GitHub Pages
 
 - O Pages servia os arquivos crus da `main`, sem build, e o site saía sem imagens e sem JavaScript.
-- O workflow novo **`.github/workflows/pages.yml`** roda `npm run build` com `BASE_PATH=/Projeto-Advogacia/` e publica `dist/`. A fonte do Pages no GitHub está em "GitHub Actions".
+- O workflow novo **`.github/workflows/pages.yml`** roda `npm run build` com `BASE_PATH=/ADVOGACIA/` e publica `dist/`. A fonte do Pages no GitHub está em "GitHub Actions".
 - **`vite.config.js`:** a base só muda no build. Dev, testes e hospedagem na raiz de um domínio continuam em `/`.
 - **Links internos (`<a href>`) relativos** (`privacidade.html`, `./`, `./#contato`), porque o Vite não reescreve links de navegação.
 

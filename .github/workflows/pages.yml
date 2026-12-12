@@ -1,7 +1,7 @@
 name: Pages
 
 # Publica o build do Vite (dist/) no GitHub Pages a cada push na main.
-# O site fica em https://patrickbrayam911.github.io/Projeto-Advogacia/, por isso o build usa BASE_PATH.
+# O site fica em https://patrickbrayam911.github.io/ADVOGACIA/, por isso o build usa BASE_PATH.
 on:
   push:
     branches: [main]
